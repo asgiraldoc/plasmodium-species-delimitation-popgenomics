@@ -1,0 +1,9 @@
+*.fa
+*.fas
+*.fasta
+*.fna
+*.faa
+*.vcf*
+*.trees
+*.log
+__pycache__/
